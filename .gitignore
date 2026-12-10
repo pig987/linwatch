@@ -1,3 +1,5 @@
 linwatch
 *.o
 .vscode/
+/test/*
+!/test/*.cpp
